@@ -1,0 +1,142 @@
+{
+  "lang": "zh",
+  "figures": [
+    {
+      "n_texts": 81,
+      "n_text_overlaps": 0,
+      "text_overlaps": [],
+      "n_text_outside": 0,
+      "text_outside": [],
+      "n_cjk_texts": 23,
+      "cjk_texts": [
+        "时隙 / h",
+        "功率 / MW",
+        "(a) DC 负荷与风光消纳",
+        "M1 固定任务 DC负荷",
+        "M1 固定任务 风光消纳",
+        "M4 完整联动 DC负荷",
+        "M4 完整联动 风光消纳",
+        "时隙 / h",
+        "弃电 / MWh",
+        "(b) 逐时弃风弃光"
+      ],
+      "name": "fig1_ieee14_regular",
+      "png": "R:\\支撑绿电消纳的电-算-碳协同联动机制\\results\\paper_final\\figures\\fig1_ieee14_regular.png",
+      "pdf": "R:\\支撑绿电消纳的电-算-碳协同联动机制\\results\\paper_final\\figures\\fig1_ieee14_regular.pdf",
+      "png_bytes": 530903,
+      "pdf_bytes": 38738,
+      "ok": true
+    },
+    {
+      "n_texts": 75,
+      "n_text_overlaps": 0,
+      "text_overlaps": [],
+      "n_text_outside": 0,
+      "text_outside": [],
+      "n_cjk_texts": 21,
+      "cjk_texts": [
+        "时隙 / h",
+        "负载率 / p.u.",
+        "(a) 最终支路最大负载率",
+        "M3 无AC反馈 最终负载率",
+        "M4 完整联动 最终负载率",
+        "时隙 / h",
+        "削减可再生 / MWh",
+        "(b) 执行期回退削减（M3 24 次 / M4 0 次触发）",
+        "M3 无AC反馈 削减可再生",
+        "M4 完整联动 削减可再生"
+      ],
+      "name": "fig2_ieee14_congested",
+      "png": "R:\\支撑绿电消纳的电-算-碳协同联动机制\\results\\paper_final\\figures\\fig2_ieee14_congested.png",
+      "pdf": "R:\\支撑绿电消纳的电-算-碳协同联动机制\\results\\paper_final\\figures\\fig2_ieee14_congested.pdf",
+      "png_bytes": 394615,
+      "pdf_bytes": 39326,
+      "ok": true
+    },
+    {
+      "n_texts": 93,
+      "n_text_overlaps": 0,
+      "text_overlaps": [],
+      "n_text_outside": 0,
+      "text_outside": [],
+      "n_cjk_texts": 21,
+      "cjk_texts": [
+        "容量系数",
+        "弃电 / MWh",
+        "(a) 南部走廊支路容量限额",
+        "M1 固定任务",
+        "M3 无AC反馈",
+        "M4 完整联动",
+        "系统排放 / tCO2",
+        "(b) 碳价 λ_c（CNY/t）",
+        "M1 固定任务",
+        "M3 无AC反馈"
+      ],
+      "name": "fig3_sensitivity",
+      "png": "R:\\支撑绿电消纳的电-算-碳协同联动机制\\results\\paper_final\\figures\\fig3_sensitivity.png",
+      "pdf": "R:\\支撑绿电消纳的电-算-碳协同联动机制\\results\\paper_final\\figures\\fig3_sensitivity.pdf",
+      "png_bytes": 492533,
+      "pdf_bytes": 73446,
+      "ok": true
+    },
+    {
+      "n_texts": 52,
+      "n_text_overlaps": 0,
+      "text_overlaps": [],
+      "n_text_outside": 0,
+      "text_outside": [],
+      "n_cjk_texts": 19,
+      "cjk_texts": [
+        "M1 固定任务",
+        "M2 无碳机制",
+        "M4 完整联动",
+        "M5 风险感知",
+        "系统排放 / tCO2",
+        "(a) 排放分布",
+        "M1 固定任务",
+        "M2 无碳机制",
+        "M4 完整联动",
+        "M5 风险感知"
+      ],
+      "name": "fig4_risk_50d",
+      "png": "R:\\支撑绿电消纳的电-算-碳协同联动机制\\results\\paper_final\\figures\\fig4_risk_50d.png",
+      "pdf": "R:\\支撑绿电消纳的电-算-碳协同联动机制\\results\\paper_final\\figures\\fig4_risk_50d.pdf",
+      "png_bytes": 253957,
+      "pdf_bytes": 34779,
+      "ok": true
+    },
+    {
+      "n_texts": 51,
+      "n_text_overlaps": 0,
+      "text_overlaps": [],
+      "n_text_outside": 0,
+      "text_outside": [],
+      "n_cjk_texts": 20,
+      "cjk_texts": [
+        "常规日\nBASE",
+        "拥堵日\nSTRESS",
+        "(a) 弃电 / MWh",
+        "(a) 弃电对比",
+        "常规日\nBASE",
+        "拥堵日\nSTRESS",
+        "(b) 系统排放 / tCO2",
+        "(b) 系统排放对比",
+        "M1 固定任务",
+        "M3 无AC反馈"
+      ],
+      "name": "fig5_ieee39",
+      "png": "R:\\支撑绿电消纳的电-算-碳协同联动机制\\results\\paper_final\\figures\\fig5_ieee39.png",
+      "pdf": "R:\\支撑绿电消纳的电-算-碳协同联动机制\\results\\paper_final\\figures\\fig5_ieee39.pdf",
+      "png_bytes": 256748,
+      "pdf_bytes": 35017,
+      "ok": true
+    }
+  ],
+  "tables": {
+    "n_issues": 0,
+    "issues": [],
+    "max_abs_error": 0.0,
+    "ok": true
+  },
+  "ok": true
+}
